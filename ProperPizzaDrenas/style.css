@@ -1,0 +1,295 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;   /* background i bardhë */
+  color: #111;        /* tekst i errët */
+}
+header {
+  background: #ffffff; /* sfond i bardhë */
+  color: #111;
+  padding: 20px;
+  border-bottom: 3px solid #e63946;
+  
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  height: 70px;
+  width: auto;
+}
+
+.logo h1 {
+  font-size: 2rem;
+  margin: 0;
+  color: #e63946;
+}
+
+.contact-info {
+  text-align: right;
+}
+
+.contact-info a {
+  color: #111;
+  text-decoration: none;
+  margin-left: 15px;
+    margin-bottom: 8px;
+
+  font-weight: bold;
+  font-size: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: color 0.3s;
+}
+
+.contact-info a:hover {
+  color: #e63946;
+}
+
+.contact-info .instagram {
+  color: #e1306c; /* ngjyrë Instagram */
+}
+
+.contact-info .instagram:hover {
+  color: #c12d5a;
+}
+
+/* 📱 Telefon & Tablet */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .logo {
+    justify-content: center;
+    margin-bottom: 15px;
+  }
+
+  .logo h1 {
+    font-size: 1.6rem;
+  }
+
+  .logo img {
+    height: 110px;
+  }
+
+  .contact-info {
+    text-align: center;
+  }
+
+  .contact-info a {
+    font-size: 1rem;
+    margin-left: 10px;
+  }
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 karta në rresht */
+  gap: 20px;
+  padding: 20px;
+}
+
+.pizza-card {
+  background: #ffffff;   /* kartela e bardhë */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  text-align: center;   /* qendër për tekstin */
+}
+
+.pizza-card:hover {
+  transform: scale(1.05);
+}
+
+.pizza-card img {
+  width: 65%;            /* më e vogël që të duket e plotë */
+  height: auto;          /* ruan raportin origjinal */
+  object-fit: contain;   /* foto e plotë, jo e prerë */
+  margin: 15px auto;     /* qendër në kartelë */
+  display: block;
+}
+
+.pizza-info {
+  padding: 15px;
+  margin-top: -25px;
+}
+
+.pizza-info h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #e63946;   /* ngjyra e titullit */
+}
+
+.pizza-info p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #444;      /* gri e butë */
+}
+
+.prices {
+  display: flex;
+  flex-direction: column;
+    font-size: 0.8rem;   /* më e vogël */
+
+}
+
+.prices span {
+  background: #f5f5f5;
+  margin: 3px 0;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: #111;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #f2f2f2;
+  margin-top: 30px;
+  color: #555;
+}
+
+
+/* Butonat për filtrat - version modern dhe kompakt */
+.menu-nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px; /* pak më pak hapësirë midis butonave */
+  margin: 15px 0; /* pak më pak margin */
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: #e63946;
+  color: #fff;
+  border: none;
+  padding: 6px 12px; /* më kompakt */
+  border-radius: 20px; /* radius i butë */
+  font-size: 0.9rem; /* pak më i vogël */
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.filter-btn:hover {
+  background: #ff5252;
+  transform: translateY(-2px); /* efekt i vogël hover */
+}
+
+.filter-btn.active {
+  background: #111;
+  color: #fff;
+}
+
+
+#back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  padding: 10px 15px;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  display: none; /* fshehur në fillim */
+  z-index: 1000;
+  transition: opacity 0.3s;
+}
+
+#back-to-top:hover {
+  background-color: #e63946;
+}
+
+.menu-category .category-img {
+  width: 100%;           /* mbush të gjithë gjerësinë e kontejnerit */
+  max-height: 200px;     /* lartësi e kontrolluar për të mos zënë shumë vend */
+  height: auto;          /* ruan raportin origjinal */
+  display: block;
+  margin: 0;             /* heq hapësirat majtas dhe djathtas */
+  border-radius: 12px;   /* pamje moderne */
+  object-fit: cover;     /* mbush kontejnerin duke mbajtur raportin */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* hije e lehtë */
+}
+
+/* 📱 Responsive për mobile */
+@media (max-width: 768px) {
+  .menu-category .category-img {
+    max-height: 350px;   /* pak më e vogël në mobile */
+  }
+}
+
+
+/* Lista e Sandwich */
+.menu-category ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-category li {
+  display: flex;
+  justify-content: space-between; /* Emri majtas, çmimi djathtas */
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e0e0e0; /* linjë e hollë ndarëse */
+  font-family: 'Arial', sans-serif;
+  font-size: 1rem;
+  color: #111; /* tekst i errët si pjesa tjetër */
+}
+
+.menu-category li:last-child {
+  border-bottom: none; /* hiq linjën e fundit */
+}
+
+.item-name {
+  font-weight: 600;
+  color: #111; /* i njëjtë si teksti kryesor */
+}
+
+.item-price {
+  font-weight: 500;
+  color: #e63946; /* e njëjtë si titujt e picave */
+}
+
+
+
+
+.item-info {
+  display: flex;
+  flex-direction: column; /* emri sipër, çmimi poshtë */
+}
+
+.item-name {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.item-price {
+  font-size: 0.9rem;
+}
+
+.item-img {
+  width: 60px;   /* madhësia e fotos */
+  height: 60px;
+  object-fit: cover; /* fotoja e plotë pa shtrembërim */
+  border-radius: 8px;
+}
